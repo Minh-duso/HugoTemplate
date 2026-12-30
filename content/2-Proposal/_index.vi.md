@@ -39,7 +39,7 @@ STAGING PENDING – Đã chuẩn bị phần triển khai và cấu hình, còn 
 | --- | --- |
 | Tên dự án | PlavSky |
 | Loại dự án | Nền tảng học lập trình và khoa học máy tính |
-| Nhóm PPSE thực hiện | Hạ Nguyễn Quốc Trung / Hồ Văn Minh / Nguyễn Bảo Minh |
+| Nhóm PPSE thực hiện | Hạ Nguyễn Quốc Trung / Hồ Văn Tùng / Nguyễn Bảo Minh |
 | Kho mã nguồn | PlavSky-submain03 |
 | Nhánh | main |
 | Đối tượng đọc | Người hướng dẫn OJT / Giám sát kỹ thuật |

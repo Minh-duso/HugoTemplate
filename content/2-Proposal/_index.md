@@ -40,7 +40,7 @@ STAGING PENDING: Implementation and configuration are prepared, but live AWS ver
 | --- | --- |
 | Project Name | PlavSky |
 | Project Type | Coding & Computer Science Learning Platform |
-| Prepared by Team PPSE | Hạ Nguyễn Quốc Trung / Hồ Văn Minh / Nguyễn Bảo Minh |
+| Prepared by Team PPSE | Hạ Nguyễn Quốc Trung / Hồ Văn Tùng / Nguyễn Bảo Minh |
 | Repository | PlavSky-submain03 |
 | Branch | main |
 | Target Audience | OJT Mentor / Technical Supervisor |
