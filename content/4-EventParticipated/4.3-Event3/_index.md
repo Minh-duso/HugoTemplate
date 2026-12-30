@@ -8,7 +8,7 @@ pre: " <b> 4.3. </b> "
 
 # Summary Report: “Cloud Mastery”
 
-&emsp;Date & Time: 09:00, Dêcmber 12, 2026
+&emsp;Date & Time: 09:00, December 12, 2026
 
 &emsp;Location: 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City
 
