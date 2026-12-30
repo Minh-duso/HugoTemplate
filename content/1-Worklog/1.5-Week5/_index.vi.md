@@ -1,59 +1,36 @@
 ---
 title: "Worklog Tuần 5"
-date: 2024-01-01
-weight: 1
+date: 2026-11-10
+weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 5:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Cải thiện và tài liệu hóa kiến trúc hosting AWS cho PlavSky.
+* Tìm hiểu cách Amazon S3 và CloudFront phối hợp lưu trữ, phân phối website.
+* Tìm hiểu cách truy cập website trên môi trường hosting mà không phụ thuộc localhost.
+* Tham gia workshop AWS thứ hai và tìm hiểu thêm các lĩnh vực AWS Cloud.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 1 | - Trình bày sơ đồ kiến trúc frontend PlavSky đã tạo để nhóm xem xét.<br>- Nhận phản hồi và đánh giá từ trưởng nhóm và các thành viên.<br>- Vẽ luồng kiến trúc Amazon S3 và CloudFront.<br>- Kiểm tra truy cập website mà không chạy máy chủ phát triển cục bộ. | 10/11/2026 | 10/11/2026 | — |
+| 2 | - Tham dự workshop AWS thứ hai.<br>- Tìm hiểu các lĩnh vực Identity, Observability, Memory và các chủ đề liên quan.<br>- Tham gia quiz tương tác để ôn tập kiến thức workshop.<br>- Tìm hiểu quy trình triển khai dự án trong thực tế và các thách thức đi kèm. | 14/11/2026 | 14/11/2026 | — |
 
 ### Kết quả đạt được tuần 5:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* Nhận phản hồi tích cực từ trưởng nhóm và các thành viên về sơ đồ kiến trúc PlavSky.
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+* Tạo sơ đồ minh họa cách Amazon S3 và CloudFront phối hợp phân phối nội dung website.
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
+* Có trải nghiệm truy cập website qua môi trường hosting mà không dùng localhost.
 
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
+* Tham dự workshop AWS thứ hai và mở rộng kiến thức về Identity, Observability và Memory.
 
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
+* Tham gia quiz tương tác để củng cố kiến thức workshop.
 
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
+* Hiểu rõ hơn quy trình triển khai thực tế và những thách thức nhà phát triển có thể gặp.
 

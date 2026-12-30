@@ -1,57 +1,45 @@
 ---
 title: "Week 1 Worklog"
-date: 2024-01-01
+date: 2026-10-16
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 1 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Explore the AWS workplace and become familiar with the working environment.
+* Understand the basic AWS services and their main functions.
+* Create an AWS Free Tier account.
+* Develop an initial architecture solution draft for the project.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 1 | - Explore the AWS workplace and become familiar with the working environment. | 16/10/2026 | 16/10/2026 | — |
+| 2 | - Learn about essential AWS services: Amazon S3, Amazon CloudFront, Amazon DynamoDB, AWS IAM, Amazon Cognito, AWS Lambda, and Amazon API Gateway. | 16/10/2026 | 16/10/2026 | AWS Documentation |
+| 3 | - Create an AWS Free Tier account.<br>- Draw an initial AWS solution architecture draft. | 16/10/2026 | 16/10/2026 | <https://aws.amazon.com/vi/profile> |
 
 ### Week 1 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* Gained a basic understanding of essential AWS services and their purposes:
 
-* Successfully created and configured an AWS Free Tier account.
+  * Amazon S3 stores files, images, videos, and other data.
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
+  * Amazon CloudFront delivers website content faster through a global CDN.
 
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
+  * Amazon DynamoDB is a NoSQL database for storing and retrieving data.
 
-* Used AWS CLI to perform basic operations such as:
+  * AWS IAM manages users, permissions, and access to AWS resources.
 
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
+  * Amazon Cognito handles user registration, login, and authentication.
 
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+  * AWS Lambda runs backend code without requiring server management (serverless).
+
+  * Amazon API Gateway creates and manages APIs to receive HTTP requests and connect them to backend services such as Lambda.
+
+* Successfully created an AWS Free Tier account and became familiar with the AWS platform.
+
+* Completed an initial draft of the AWS solution architecture.
+

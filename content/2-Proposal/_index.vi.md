@@ -150,7 +150,9 @@ Chuẩn bị tài liệu mô tả và bàn giao kỹ thuật.
 
 ### 3. Kiến trúc giải pháp
 
-![Kiến trúc AWS tham chiếu của PlavSky](/images/5-Workshop/AWS-Architecture.jpg)
+![Kiến trúc giải pháp PlavSky](/images/2-Proposal/solutionarchitecture.png)
+
+*Hình 3 – Luồng truy cập người dùng và triển khai của nhà phát triển (thiết kế tham chiếu).*
 
 #### Tổng quan kiến trúc
 
@@ -405,15 +407,42 @@ Ngày cụ thể sẽ được xác định sau khi có môi trường AWS.
 
 #### Dự toán chi phí
 
-Chưa có dự toán theo mức sử dụng. Cần ước tính số người dùng Staging, yêu cầu, dung lượng lưu trữ, lưu lượng và mức sử dụng AI trước khi tính ngân sách.
+Bản xuất AWS Pricing Calculator ngày **30/12/2026** ước tính chi phí hạ tầng PlavSky ở mức **14,37 USD/tháng**, **0,00 USD chi phí ban đầu** và **172,44 USD trong 12 tháng**. Chi phí 12 tháng giả định mức sử dụng mỗi tháng không đổi.
+
+Bản dự toán sử dụng khu vực Châu Á – Thái Bình Dương (Sydney), phù hợp với khu vực trong ảnh dự án.
+
+[Tải bản xuất AWS Pricing Calculator](/images/2-Proposal/estimation.pdf)
+
+#### Hình ảnh bản dự toán
+
+![Bản dự toán AWS, trang 1](/images/2-Proposal/estimation-page-1.png)
+
+*Hình 6.1 – Tổng quan chi phí và chi tiết dịch vụ AWS, trang 1.*
+
+![Bản dự toán AWS, trang 2](/images/2-Proposal/estimation-page-2.png)
+
+*Hình 6.2 – Chi tiết SQS, EventBridge và ghi chú của bản dự toán, trang 2.*
 
 #### Chi phí hạ tầng
 
-Các nhóm dịch vụ liên quan gồm S3, CloudFront, API Gateway, Lambda, DynamoDB, Cognito, SQS, EventBridge và CloudWatch.
+| Dịch vụ | Mô tả và giả định sử dụng trong dự toán | USD/tháng |
+| --- | --- | ---: |
+| Amazon S3 | Lưu tệp frontend và tài nguyên. Dự toán gồm 2 GB S3 Standard, 500 yêu cầu PUT/COPY/POST/LIST và 500 yêu cầu GET/khác. S3 Select quét và trả về mỗi loại 2 GB. Dữ liệu truyền vào và ra đều là 2 GB. | 0,24 |
+| Amazon CloudWatch | Theo dõi log và lỗi của Lambda và API Gateway. Dự toán gồm 20 chỉ số, 1 GB log Standard, 70 sự kiện/span OpenTelemetry trên thiết bị di động hoặc span mỗi lượt truy cập, với tỷ lệ lấy mẫu 1. Các loại log và dữ liệu chuyển tiếp khác được liệt kê ở mức 0 GB. | 6,67 |
+| Amazon API Gateway | Xử lý yêu cầu cho bài học lập trình, quiz và tiến độ học tập. Dự toán gồm 0,1 triệu yêu cầu HTTP API/tháng, kích thước trung bình 34 KB. Không chọn bộ nhớ đệm. | 0,13 |
+| AWS Lambda | Xử lý bài nộp quiz, tính điểm và theo dõi tiến độ. Bản xuất ghi 100.000 lượt gọi buffered/tháng trên x86 với 512 MB lưu trữ tạm. PDF chưa hiển thị đầy đủ giả định về thời gian chạy và bộ nhớ. | 0,00 |
+| Amazon DynamoDB | Lưu quiz, tài khoản, câu hỏi, kết quả và tiến độ. Dự toán dùng bảng Standard, bản ghi trung bình 1 KB và 3,5 GB lưu trữ. Bản xuất còn ghi 20.000 yêu cầu Streams GetRecords, 10 GB sao lưu theo yêu cầu, 5 GB lưu trữ khôi phục theo thời điểm, 10 GB khôi phục bảng, 2 GB xuất toàn bộ, 2 GB xuất tăng dần và 1 GB nhập dữ liệu. | 5,73 |
+| Amazon CloudFront | Phân phối nội dung website học tập. Dự toán gồm 100.000 yêu cầu HTTPS, 10 GB truyền ra Internet và 1 GB truyền đến origin. | 1,38 |
+| Amazon Cognito | Hỗ trợ đăng ký và đăng nhập. Dự toán ghi 100 người dùng hoạt động hằng tháng và 100 yêu cầu token. Các tính năng bảo mật nâng cao được tắt trong bản dự toán. | 0,22 |
+| Amazon SQS | Xếp hàng thông điệp để xử lý thông báo bất đồng bộ. Bản xuất liệt kê hàng đợi Standard, chưa hiển thị số lượng yêu cầu. | 0,00 |
+| Amazon EventBridge | Lên lịch kích hoạt định kỳ quá trình xử lý thông báo. Bản xuất ghi payload 1 KB, chưa hiển thị số lượt kích hoạt. | 0,00 |
+| **Tổng** | **Chi phí ước tính hằng tháng** | **14,37** |
+
+Số tiền trên được lấy theo PDF. Mức 0,00 USD có thể do làm tròn hoặc hạn mức áp dụng. PDF chưa hiển thị mọi tham số tính phí. Chi phí thực tế phụ thuộc mức sử dụng, khu vực, điều kiện giá và thuế. Dịch vụ AI, nhắn tin và các dịch vụ bổ sung chưa được tính nếu không được liệt kê riêng.
 
 #### Cảnh báo ngân sách
 
-Đề xuất liệt kê các ngưỡng cảnh báo ban đầu 5, 10 và 20 USD. Đây chưa phải dự toán chi phí hay giới hạn chi tiêu được bảo đảm.
+Đề xuất liệt kê các ngưỡng cảnh báo ban đầu 5, 10 và 20 USD. Các ngưỡng này không giới hạn chi tiêu. Cần xem lại ngưỡng theo dự toán khu vực đã điều chỉnh và mức sử dụng thực tế.
 
 ### 7. Đánh giá rủi ro
 

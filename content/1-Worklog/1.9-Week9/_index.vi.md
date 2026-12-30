@@ -1,59 +1,34 @@
 ---
 title: "Worklog Tuần 9"
-date: 2024-01-01
-weight: 1
+date: 2026-12-12
+weight: 9
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 9:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Tham dự workshop AWS thứ ba và mở rộng kiến thức vận hành AWS.
+* Tìm hiểu Payment Services và cách phân tích yêu cầu thất bại.
+* Tìm hiểu khái niệm Golden Path và vai trò trong việc tạo, triển khai dịch vụ.
+* Học các thực hành CloudOps gồm Monitoring, Deployment và Provisioning.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 1 | - Tham dự workshop AWS thứ ba.<br>- Tìm hiểu Payment Services và phân tích tình huống yêu cầu thành công, thất bại.<br>- Tìm hiểu Golden Path và vai trò trong tạo, triển khai dịch vụ.<br>- Tìm hiểu kiến trúc dịch vụ nối tiếp và khái niệm mức sẵn sàng 99,9%.<br>- Tìm hiểu CloudOps gồm Monitoring, Deployment và Provisioning. | 12/12/2026 | 12/12/2026 | — |
+| 2 | - Bắt đầu viết báo cáo thực tập, gồm Blog, Events, Self-Assessment, Sharing và Feedback.<br>- Rà soát và hoàn thiện dự án. | 14/12/2026 | 14/12/2026 | — |
 
 ### Kết quả đạt được tuần 9:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* Tìm hiểu Payment Services và cách phân tích yêu cầu thất bại qua kết quả phản hồi HTTP.
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+* Hiểu ví dụ 200 yêu cầu có 50 yêu cầu thất bại, tương ứng tỷ lệ lỗi 25%.
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
+* Hiểu Golden Path là cách tiếp cận chuẩn hóa để tạo và triển khai dịch vụ.
 
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
+* Tìm hiểu kiến trúc nối tiếp gồm năm thành phần và tầm quan trọng của mức sẵn sàng 99,9%.
 
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
+* Mở rộng kiến thức CloudOps gồm Monitoring để quan sát hiệu năng, Deployment để phát hành phiên bản và Provisioning để chuẩn bị hạ tầng, tài nguyên.
 

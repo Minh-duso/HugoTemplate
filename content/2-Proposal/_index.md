@@ -151,7 +151,9 @@ Develop declarative documentation and technical handovers.
 
 ### 3. Solution Architecture
 
-![PlavSky AWS reference architecture](/images/5-Workshop/AWS-Architecture.jpg)
+![PlavSky solution architecture](/images/2-Proposal/solutionarchitecture.png)
+
+*Figure 3 – User access and developer deployment flows (reference design).*
 
 #### Architecture Overview
 
@@ -406,15 +408,42 @@ Exact dates will be determined after AWS environment provisioning.
 
 #### Budget Estimate
 
-A usage-based cost estimate has not been provided. Estimate staging users, requests, storage, traffic and AI usage before calculating the budget.
+The AWS Pricing Calculator export dated **30 December 2026** estimates PlavSky infrastructure at **USD 14.37 per month**, with **USD 0.00 upfront** and **USD 172.44 for 12 months**. The 12-month figure assumes the same monthly usage throughout the year.
+
+The estimate uses Asia Pacific (Sydney), consistent with the region shown in the project screenshots.
+
+[Download the AWS Pricing Calculator export](/images/2-Proposal/estimation.pdf)
+
+#### Estimate Screenshots
+
+![AWS estimate, page 1](/images/2-Proposal/estimation-page-1.png)
+
+*Figure 6.1 – AWS cost summary and service details, page 1.*
+
+![AWS estimate, page 2](/images/2-Proposal/estimation-page-2.png)
+
+*Figure 6.2 – SQS, EventBridge and estimate notes, page 2.*
 
 #### Infrastructure Costs
 
-Relevant service categories include S3, CloudFront, API Gateway, Lambda, DynamoDB, Cognito, SQS, EventBridge and CloudWatch.
+| Service | Description and usage assumptions from the estimate | USD/month |
+| --- | --- | ---: |
+| Amazon S3 | Stores frontend files and assets. The estimate includes 2 GB of S3 Standard storage, 500 PUT/COPY/POST/LIST requests and 500 GET/other requests. S3 Select scans and returns 2 GB each. Inbound and outbound transfer are each 2 GB. | 0.24 |
+| Amazon CloudWatch | Monitors Lambda and API Gateway logs and errors. The estimate includes 20 metrics, 1 GB of standard log ingestion, 70 mobile OpenTelemetry events/spans or spans per visit, and a sampling rate of 1. Other listed log ingestion and delivery volumes are 0 GB. | 6.67 |
+| Amazon API Gateway | Handles requests for coding lessons, quizzes and learning progress. The estimate includes 0.1 million HTTP API requests per month with an average request size of 34 KB. No cache is selected. | 0.13 |
+| AWS Lambda | Processes quiz submissions, calculates scores and tracks learning progress. The estimate lists 100,000 buffered invocations per month on x86 with 512 MB of ephemeral storage. The export does not show all execution-duration and memory assumptions. | 0.00 |
+| Amazon DynamoDB | Stores quizzes, accounts, questions, results and progress. The estimate uses Standard tables, 1 KB average items and 3.5 GB of table storage. It also lists 20,000 Streams GetRecords requests, 10 GB of on-demand backups, 5 GB of point-in-time recovery storage, 10 GB restored, 2 GB full export, 2 GB incremental export and 1 GB import. | 5.73 |
+| Amazon CloudFront | Delivers the learning website content. The estimate includes 100,000 HTTPS requests, 10 GB transferred to the internet and 1 GB transferred to the origin. | 1.38 |
+| Amazon Cognito | Supports registration and sign-in. The estimate lists 100 monthly active users and 100 token requests. Advanced security features are disabled in the export. | 0.22 |
+| Amazon SQS | Queues notification messages for asynchronous processing. The export lists a standard queue; the request quantity is not visible in the PDF. | 0.00 |
+| Amazon EventBridge | Schedules periodic triggers for notification processing. The export lists a 1 KB payload; the number of invocations is not visible. | 0.00 |
+| **Total** | **Estimated monthly cost** | **14.37** |
+
+The amounts above are the values displayed in the PDF. A displayed USD 0.00 may reflect rounding or applicable allowances. The PDF does not provide every billing input. Actual charges depend on usage, region, applicable pricing terms and taxes. Additional AI, messaging or other services are outside this estimate unless separately included.
 
 #### Budget Alerts
 
-The proposal lists USD 5, 10 and 20 as initial alert thresholds. These are not cost estimates or guaranteed spending caps.
+The proposal lists USD 5, 10 and 20 as initial alert thresholds. These thresholds do not cap spending. Review the thresholds against the revised regional estimate and actual usage.
 
 ### 7. Risk Assessment
 

@@ -1,59 +1,37 @@
 ---
 title: "Worklog Tuần 2"
-date: 2024-01-01
-weight: 1
+date: 2026-10-23
+weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 2:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Tìm hiểu AWS Pricing Calculator và cách sử dụng.
+* Học cách ước tính chi phí của các dịch vụ AWS.
+* Áp dụng việc dự toán chi phí cho dự án nhóm PlavSky.
+* Hỗ trợ nhóm nghiên cứu và chọn dịch vụ AWS phù hợp.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 1 | - Tìm hiểu AWS Pricing Calculator.<br>- Nắm cách chọn dịch vụ và nhập mức sử dụng dự kiến.<br>- Thực hành ước tính chi phí dịch vụ AWS. | 23/10/2026 | 23/10/2026 | <https://calculator.aws/> |
+| 2 | - Áp dụng dự toán chi phí AWS cho PlavSky.<br>- Nghiên cứu dịch vụ AWS phù hợp với kiến trúc đề xuất. | 23/10/2026 | 23/10/2026 | — |
+| 3 | - Hỗ trợ tổ chức sự kiện AWS.<br>- Nghiên cứu và hỗ trợ trưởng nhóm chuẩn bị đề xuất, lựa chọn dịch vụ AWS. | 23/10/2026 | 23/10/2026 | — |
 
 ### Kết quả đạt được tuần 2:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* Làm quen AWS Pricing Calculator và cách ước tính chi phí dịch vụ.
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+* Áp dụng quy trình dự toán cho dự án PlavSky.
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
+* Tham gia nghiên cứu, đánh giá dịch vụ AWS để hỗ trợ đề xuất của nhóm.
 
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
+* Hỗ trợ tổ chức một sự kiện AWS.
 
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
+* Gặp khó khăn khi ước tính chi phí chính xác do khác biệt về cấu hình và mức sử dụng.
 
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
+* Nghiên cứu thêm và tham khảo ví dụ từ dự án khác để cải thiện dự toán.
 

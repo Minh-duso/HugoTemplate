@@ -6,34 +6,34 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+During my internship at Amazon Web Services from **16 October 2026** to **31 December 2026**, I had the opportunity to apply knowledge from my academic studies in a professional working environment.
 
-During my internship at **[Company/Organization Name]** from **[start date]** to **[end date]**, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.  
-I participated in **[briefly describe the main project or task]**, through which I improved my skills in **[list skills: programming, analysis, reporting, communication, etc.]**.  
+My main responsibility was reviewing and documenting hosting requirements for the PlavSky web application, with a focus on Amazon S3 and Amazon CloudFront. I studied SPA routing, direct URL access, page refresh behaviour, static asset delivery, 404 error handling, and cache invalidation. I also prepared architecture documentation and configuration and testing checklists to support the team's review of the hosting setup. This work helped me develop my architecture documentation, analytical thinking, communication, and collaboration skills.
 
-In terms of work ethic, I always strived to complete tasks well, complied with workplace regulations, and actively engaged with colleagues to improve work efficiency.
+Throughout the internship, I made an effort to fulfil my responsibilities, follow workplace policies, and maintain positive relationships with colleagues. I was willing to learn from others and contribute to team activities.
 
-To objectively reflect on my internship period, I would like to evaluate myself based on the following criteria:
+The following table summarises my self-assessment.
 
-| No. | Criteria                            | Description                                                                                      | Good | Fair | Average |
-| --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | ---- | ---- | ------- |
-| 1   | **Professional knowledge & skills** | Understanding of the field, applying knowledge in practice, proficiency with tools, work quality | ✅    | ☐    | ☐       |
-| 2   | **Ability to learn**                | Ability to absorb new knowledge and learn quickly                                                | ☐    | ✅    | ☐       |
-| 3   | **Proactiveness**                   | Taking initiative, seeking out tasks without waiting for instructions                            | ✅    | ☐    | ☐       |
-| 4   | **Sense of responsibility**         | Completing tasks on time and ensuring quality                                                    | ✅    | ☐    | ☐       |
-| 5   | **Discipline**                      | Adhering to schedules, rules, and work processes                                                 | ☐    | ☐    | ✅       |
-| 6   | **Progressive mindset**             | Willingness to receive feedback and improve oneself                                              | ☐    | ✅    | ☐       |
-| 7   | **Communication**                   | Presenting ideas and reporting work clearly                                                      | ☐    | ✅    | ☐       |
-| 8   | **Teamwork**                        | Working effectively with colleagues and participating in teams                                   | ✅    | ☐    | ☐       |
-| 9   | **Professional conduct**            | Respecting colleagues, partners, and the work environment                                        | ✅    | ☐    | ☐       |
-| 10  | **Problem-solving skills**          | Identifying problems, proposing solutions, and showing creativity                                | ☐    | ✅    | ☐       |
-| 11  | **Contribution to project/team**    | Work effectiveness, innovative ideas, recognition from the team                                  | ✅    | ☐    | ☐       |
-| 12  | **Overall**                         | General evaluation of the entire internship period                                               | ✅    | ☐    | ☐       |
+| No. | Criteria | Description | Good | Fair | Average |
+| --- | --- | --- | --- | --- | --- |
+| 1 | **Technical Knowledge and Competence** | Understanding professional concepts, applying knowledge, using relevant tools, and maintaining work quality. | ✅ | ☐ | ☐ |
+| 2 | **Learning Ability** | Understanding new information and adapting to unfamiliar tasks. | ✅ | ☐ | ☐ |
+| 3 | **Initiative and Self-Motivation** | Taking initiative and working independently when appropriate. | ✅ | ☐ | ☐ |
+| 4 | **Responsibility and Commitment** | Fulfilling duties, meeting deadlines, and maintaining expected quality. | ✅ | ☐ | ☐ |
+| 5 | **Workplace Discipline** | Following working hours, organisational policies, and procedures. | ✅ | ☐ | ☐ |
+| 6 | **Willingness to Improve** | Receiving constructive feedback and developing personal and professional skills. | ✅ | ☐ | ☐ |
+| 7 | **Communication Skills** | Expressing ideas and communicating work progress clearly. | ✅ | ☐ | ☐ |
+| 8 | **Collaboration and Teamwork** | Cooperating with colleagues and sharing responsibilities. | ✅ | ☐ | ☐ |
+| 9 | **Professional Attitude** | Showing respect and maintaining appropriate workplace behaviour. | ✅ | ☐ | ☐ |
+| 10 | **Analytical and Problem-Solving Ability** | Recognising challenges and evaluating possible solutions. | ✅ | ☐ | ☐ |
+| 11 | **Team and Project Contribution** | Participating in project activities and contributing useful work. | ✅ | ☐ | ☐ |
+| 12 | **Overall Internship Performance** | Overall development, work performance, and achievements during the internship. | ✅ | ☐ | ☐ |
 
 ### Needs Improvement
 
-* Strengthen discipline and strictly comply with the rules and regulations of the company or any organization  
-* Improve problem-solving thinking  
-* Enhance communication skills in both daily interactions and professional contexts, including handling situations effectively
+- Improve time management and discipline when completing tasks and meeting deadlines.
+- Analyse problems more carefully and develop effective solutions independently.
+- Strengthen technical knowledge and practical skills in AWS services and web hosting.
+- Communicate more clearly when discussing tasks, reporting progress, and collaborating.
+- Be more proactive in asking questions, seeking feedback, and learning from experienced colleagues.
+- Pay closer attention to detail to improve the accuracy and quality of my work.

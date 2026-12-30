@@ -6,42 +6,50 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
-
-> Here, you can freely share your personal opinions about your experience participating in the First Cloud AI Journey program. This will help the FCAJ team improve any shortcomings based on the following aspects:
-
 ### Overall Evaluation
 
 **1. Working Environment**  
-The working environment is very friendly and open. FCAJ members are always willing to help whenever I encounter difficulties, even outside working hours. The workspace is tidy and comfortable, helping me focus better. However, I think it would be nice to have more social gatherings or team bonding activities to strengthen relationships.
+I found the working environment welcoming and professional. Colleagues were approachable and shared their knowledge when I needed help. The comfortable workspace also helped me concentrate on my tasks and learn alongside the team.
 
 **2. Support from Mentor / Team Admin**  
-The mentor provides very detailed guidance, explains clearly when I don’t understand, and always encourages me to ask questions. The admin team supports administrative tasks, provides necessary documents, and creates favorable conditions for me to work effectively. I especially appreciate that the mentor allows me to try and solve problems myself instead of just giving the answer.
+My mentor gave me clear directions and constructive feedback. When I faced a difficulty, the guidance I received helped me understand the issue and work towards a solution independently. The administrative team provided information and assistance that helped me adapt to company processes.
 
 **3. Relevance of Work to Academic Major**  
-The tasks I was assigned align well with the knowledge I learned at university, while also introducing me to new areas I had never encountered before. This allowed me to both strengthen my foundational knowledge and gain practical skills.
+The work aligned with my Computing studies, particularly software development, system architecture, and cloud computing. Applying what I had learned in class gave me a clearer understanding of how AWS services are used in practical settings.
 
 **4. Learning & Skill Development Opportunities**  
-During the internship, I learned many new skills such as using project management tools, teamwork skills, and professional communication in a corporate environment. The mentor also shared valuable real-world experiences that helped me better plan my career path.
+I developed my understanding of AWS services, system architecture, documentation, and troubleshooting through the internship. Daily tasks and collaboration also helped me improve my communication, teamwork, time management, and problem-solving skills.
 
 **5. Company Culture & Team Spirit**  
-The company culture is very positive: everyone respects each other, works seriously but still keeps things enjoyable. When there are urgent projects, everyone works together and supports one another regardless of their position. This made me feel like a real part of the team, even as an intern.
+I appreciated the respect and cooperation among team members. Their willingness to share experiences made it easier for me to ask questions, express ideas, and feel more confident as an intern.
 
 **6. Internship Policies / Benefits**  
-The company provides an internship allowance and offers flexible working hours when needed. In addition, having the opportunity to join internal training sessions is a big plus.
+The internship offered clear working arrangements and resources to help me carry out my responsibilities. I valued the opportunity to work on practical projects and learn from experienced colleagues.
 
 ---
 
 ### Additional Questions
-- What did you find **most satisfying** during your internship?  
-- What do you think the company **should improve** for future interns?  
-- If recommending to a friend, would you **suggest they intern here**? Why or why not?  
+
+**1. What did you find most satisfying during your internship?**  
+I particularly enjoyed the AWS workshops and my work on PlavSky. Experiencing a professional environment and learning directly from experienced team members made the opportunity to explore cloud technologies especially rewarding.
+
+**2. What do you think the company should improve for future interns?**  
+Technical sessions could benefit from clearer, more structured presentations and additional practical examples. These would help interns understand complex concepts and apply them to their work.
+
+**3. If recommending to a friend, would you suggest they intern here? Why or why not?**  
+I would recommend AWS to friends interested in an IT career. The supportive environment, practical project opportunities, and access to experienced professionals offer valuable ways to develop their skills.
 
 ---
 
 ### Suggestions & Expectations
-- Do you have any suggestions to improve the internship experience?  
-- Would you like to continue this program in the future?  
-- Any other comments (free sharing):
+
+**Do you have any suggestions to improve the internship experience?**  
+I would welcome more interactive sessions, demonstrations, and hands-on workshop activities. Examples drawn from real projects could help interns connect technical concepts with their assignments.
+
+**Would you like to continue this program in the future?**  
+I hope AWS continues the program. It gives students a chance to gain practical experience, build professional skills, and learn more about the technology industry.
+
+**Any other comments (free sharing):**  
+I am grateful to AWS, the instructors, my mentors, and the team for their support. Alongside technical knowledge, I learned a great deal about teamwork, communication, and professional responsibility.
+
+I enjoyed the internship and hope to have the opportunity to return to AWS as a full-time employee in the future.

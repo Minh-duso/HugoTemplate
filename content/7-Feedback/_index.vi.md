@@ -5,40 +5,51 @@ weight: 7
 chapter: false
 pre: " <b> 7. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
->Tại đây bạn có thể tự do đóng góp ý kiến cá nhân về những trải nghiệm khi tham gia chương trình First Cloud AI Journey, giúp team FCAJ cải thiện những vấn đề còn thiếu sót dựa trên các hạng mục sau:
 
 ### Đánh giá chung
 
 **1. Môi trường làm việc**  
-Môi trường làm việc rất thân thiện và cởi mở. Các thành viên trong FCAJ luôn sẵn sàng hỗ trợ khi mình gặp khó khăn, kể cả ngoài giờ làm việc. Không gian làm việc gọn gàng, thoải mái, giúp mình tập trung tốt hơn. Tuy nhiên, mình nghĩ có thể bổ sung thêm một số buổi giao lưu hoặc team bonding để mọi người hiểu nhau hơn.
+Tôi cảm nhận môi trường làm việc thân thiện và chuyên nghiệp. Đồng nghiệp dễ trao đổi và sẵn lòng chia sẻ kiến thức khi tôi cần hỗ trợ. Không gian thoải mái cũng giúp tôi tập trung vào nhiệm vụ và học hỏi cùng nhóm.
 
 **2. Sự hỗ trợ của mentor / team admin**  
-Mentor hướng dẫn rất chi tiết, giải thích rõ ràng khi mình chưa hiểu và luôn khuyến khích mình đặt câu hỏi. Team admin hỗ trợ các thủ tục, tài liệu và tạo điều kiện để mình làm việc thuận lợi. Mình đánh giá cao việc mentor cho phép mình thử và tự xử lý vấn đề thay vì chỉ đưa đáp án.
+Mentor hướng dẫn rõ ràng và đưa ra phản hồi hữu ích. Khi gặp khó khăn, tôi được gợi ý để hiểu vấn đề và tự tìm hướng giải quyết. Bộ phận hành chính cũng cung cấp thông tin và hỗ trợ tôi thích nghi với quy trình của công ty.
 
 **3. Sự phù hợp giữa công việc và chuyên ngành học**  
-Công việc mình được giao phù hợp với kiến thức mình đã học ở trường, đồng thời mở rộng thêm những mảng mới mà mình chưa từng được tiếp cận. Nhờ vậy, mình vừa củng cố kiến thức nền tảng, vừa học thêm kỹ năng thực tế.
+Các nhiệm vụ phù hợp với ngành Computing của tôi, đặc biệt là phát triển phần mềm, kiến trúc hệ thống và điện toán đám mây. Việc vận dụng kiến thức đã học giúp tôi hiểu rõ hơn cách các dịch vụ AWS được sử dụng trong thực tế.
 
 **4. Cơ hội học hỏi & phát triển kỹ năng**  
-Trong quá trình thực tập, mình học được nhiều kỹ năng mới như sử dụng công cụ quản lý dự án, kỹ năng làm việc nhóm, và cả cách giao tiếp chuyên nghiệp trong môi trường công ty. Mentor cũng chia sẻ nhiều kinh nghiệm thực tế giúp mình định hướng tốt hơn cho sự nghiệp.
+Trong kỳ thực tập, tôi nâng cao hiểu biết về dịch vụ AWS, kiến trúc hệ thống, viết tài liệu và xử lý sự cố. Các nhiệm vụ hằng ngày và việc phối hợp với nhóm cũng giúp tôi cải thiện kỹ năng giao tiếp, quản lý thời gian, làm việc nhóm và giải quyết vấn đề.
 
 **5. Văn hóa & tinh thần đồng đội**  
-Văn hóa công ty rất tích cực: mọi người tôn trọng lẫn nhau, làm việc nghiêm túc nhưng vẫn vui vẻ. Khi có dự án gấp, mọi người cùng nhau cố gắng, hỗ trợ không phân biệt vị trí. Điều này giúp mình cảm thấy mình là một phần của tập thể, dù chỉ là thực tập sinh.
+Tôi trân trọng sự tôn trọng và tinh thần hợp tác giữa các thành viên. Việc mọi người sẵn lòng chia sẻ kinh nghiệm giúp tôi mạnh dạn đặt câu hỏi, trình bày ý tưởng và tự tin hơn trong vai trò thực tập sinh.
 
 **6. Chính sách / phúc lợi cho thực tập sinh**  
-Công ty có hỗ trợ phụ cấp thực tập và tạo điều kiện về thời gian linh hoạt khi cần thiết. Ngoài ra, việc được tham gia các buổi đào tạo nội bộ là một điểm cộng lớn.
+Chương trình có cách tổ chức công việc rõ ràng và cung cấp nguồn lực cần thiết để tôi thực hiện nhiệm vụ. Tôi đánh giá cao cơ hội tham gia dự án thực tế và học hỏi từ các đồng nghiệp có kinh nghiệm.
 
+---
 
 ### Một số câu hỏi khác
-- Điều bạn **hài lòng nhất** trong thời gian thực tập?  
-- Điều bạn nghĩ công ty **cần cải thiện** cho các thực tập sinh sau?  
-- Nếu giới thiệu cho bạn bè, bạn có **khuyên họ thực tập ở đây không**? Vì sao?  
 
+**1. Điều gì khiến bạn hài lòng nhất trong kỳ thực tập?**  
+Tôi đặc biệt thích các buổi workshop AWS và quá trình làm việc với PlavSky. Trải nghiệm môi trường chuyên nghiệp và học trực tiếp từ các thành viên có kinh nghiệm khiến việc tìm hiểu công nghệ đám mây trở nên ý nghĩa hơn.
+
+**2. Bạn nghĩ công ty nên cải thiện điều gì cho các thực tập sinh sau?**  
+Các buổi chia sẻ kỹ thuật có thể được cải thiện bằng cách trình bày mạch lạc hơn và bổ sung ví dụ thực tế. Điều này sẽ giúp thực tập sinh hiểu các khái niệm phức tạp và áp dụng vào công việc.
+
+**3. Bạn có giới thiệu bạn bè thực tập tại đây không? Vì sao?**  
+Tôi sẽ giới thiệu AWS cho những người bạn muốn phát triển sự nghiệp trong ngành CNTT. Môi trường hỗ trợ, cơ hội tham gia dự án và khả năng học hỏi từ người có kinh nghiệm đều giúp thực tập sinh phát triển kỹ năng.
+
+---
 
 ### Đề xuất & mong muốn
-- Bạn có đề xuất gì để cải thiện trải nghiệm trong kỳ thực tập?  
-- Bạn có muốn tiếp tục chương trình này trong tương lai?
-- Góp ý khác (tự do chia sẻ):
+
+**Bạn có đề xuất gì để cải thiện trải nghiệm thực tập?**  
+Tôi mong có thêm các buổi trao đổi tương tác, trình diễn và hoạt động thực hành trong workshop. Ví dụ từ các dự án thực tế có thể giúp thực tập sinh liên hệ kiến thức kỹ thuật với nhiệm vụ được giao.
+
+**Bạn có muốn tiếp tục chương trình này trong tương lai?**  
+Tôi mong AWS tiếp tục duy trì chương trình vì đây là cơ hội để sinh viên tích lũy kinh nghiệm thực tế, phát triển kỹ năng nghề nghiệp và hiểu thêm về ngành công nghệ.
+
+**Góp ý khác (tự do chia sẻ):**  
+Tôi chân thành cảm ơn AWS, các giảng viên, mentor và thành viên trong nhóm đã hỗ trợ tôi. Bên cạnh kiến thức kỹ thuật, tôi còn học được nhiều điều về làm việc nhóm, giao tiếp và trách nhiệm trong công việc.
+
+Tôi rất vui khi được tham gia kỳ thực tập và hy vọng có cơ hội trở lại AWS với vai trò nhân viên chính thức trong tương lai.

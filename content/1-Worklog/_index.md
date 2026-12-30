@@ -6,34 +6,25 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
+The internship worklog covers 10 weeks, from 16 October to 24 December 2026. Each week records objectives, tasks and results for the PlavSky project.
 
-**On this page**, you will need to introduce your worklog. **How** did you complete it? How many weeks did you take to complete the program? **What** did you do in those weeks?
+**Week 1:** [AWS fundamentals and initial architecture](1.1-week1/)
 
-Typically, and as a standard, a worklog is carried out over about 3 months (throughout the internship period) with weekly contents as follows:
+**Week 2:** [AWS cost estimation and project research](1.2-week2/)
 
-**Week 1:** [Getting familiar with AWS and basic AWS services](1.1-week1/)
+**Week 3:** [AWS workshop and PlavSky frontend analysis](1.3-week3/)
 
-**Week 2:** [Doing task A...](1.2-week2/)
+**Week 4:** [Frontend architecture and backend planning](1.4-week4/)
 
-**Week 3:** [Doing task B...](1.3-week3/)
+**Week 5:** [S3, CloudFront and the second AWS workshop](1.5-week5/)
 
-**Week 4:** [Doing task C...](1.4-week4/)
+**Week 6:** [Browser and developer deployment flows](1.6-week6/)
 
-**Week 5:** [Doing task D...](1.5-week5/)
+**Week 7:** [Frontend completion and architecture review](1.7-week7/)
 
-**Week 6:** [Doing task E...](1.6-week6/)
+**Week 8:** [Backend integration and AWS deployment practice](1.8-week8/)
 
-**Week 7:** [Doing task G...](1.7-week7/)
+**Week 9:** [CloudOps workshop and report preparation](1.9-week9/)
 
-**Week 8:** [Doing task H...](1.8-week8/)
+**Week 10:** [Final testing and internship report](1.10-week10/)
 
-**Week 9:** [Doing task I...](1.9-week9/)
-
-**Week 10:** [Doing task L...](1.10-week10/)
-
-**Week 11:** [Doing task M...](1.11-week11/)
-
-**Week 12:** [Doing task N...](1.12-week12/)

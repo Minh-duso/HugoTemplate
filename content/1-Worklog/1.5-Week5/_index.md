@@ -1,57 +1,36 @@
 ---
 title: "Week 5 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-11-10
+weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 5 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Improve and document the AWS hosting architecture for PlavSky.
+* Understand how Amazon S3 and CloudFront work together to host and deliver a website.
+* Learn how to access a website through a hosted environment without relying on localhost.
+* Participate in the second AWS workshop and explore additional AWS Cloud domains.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 1 | - Present previously created PlavSky frontend architecture diagrams for team review.<br>- Receive feedback and evaluation from the team leader and team members.<br>- Draw the architecture flow for Amazon S3 and CloudFront.<br>- Test website access without running a local development server. | 10/11/2026 | 10/11/2026 | — |
+| 2 | - Attend the second AWS workshop.<br>- Explore AWS Cloud domains, including Identity, Observability, Memory, and other related areas.<br>- Participate in interactive quizzes to review workshop knowledge.<br>- Learn about deploying projects into real-world environments and the challenges involved. | 14/11/2026 | 14/11/2026 | — |
 
 ### Week 5 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* Received positive feedback from the team leader and team members regarding the previously created PlavSky architecture diagrams.
 
-* Successfully created and configured an AWS Free Tier account.
+* Successfully created an architecture flow illustrating how Amazon S3 and CloudFront work together to deliver website content.
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
+* Gained practical experience in accessing the website through a hosted environment without relying on localhost.
 
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
+* Successfully attended the second AWS workshop and expanded my knowledge of AWS Cloud domains, such as Identity, Observability, and Memory.
 
-* Used AWS CLI to perform basic operations such as:
+* Participated in interactive quizzes to reinforce the knowledge gained during the workshop.
 
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
+* Improved my understanding of real-world deployment processes and the challenges developers may encounter when deploying applications.
 
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
