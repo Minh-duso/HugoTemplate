@@ -12,4 +12,4 @@ pre: " <b> 4.2. </b> "
 - **Địa điểm:** Tầng 26, Bitexco Tower, 02 Hải Triều, phường Sài Gòn, TP. Hồ Chí Minh
 - **Vai trò:** Người tham dự
 
-![Ảnh sự kiện 2](1798081396328_126818946502522278_6231790583524891423_69d32528ca390289477c00d28be86d46.jpg)
+![Ảnh sự kiện 2](/images/4-EventParticipated/1798081396328_126818946502522278_6231790583524891423_69d32528ca390289477c00d28be86d46.jpg)
